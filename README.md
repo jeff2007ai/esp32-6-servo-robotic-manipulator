@@ -4,7 +4,6 @@
 
 An ESP32-based robotic manipulator featuring six servo actuators, Wi-Fi-based wireless control, a custom WebSocket-powered web dashboard, incremental motion control, and a dual-buck-converter power distribution architecture.
 
-\<p align="center">   \<strong>Embedded Systems | Robotics | Mechatronics | Motion Control\</strong> \</p>
 
 ---
 
@@ -378,7 +377,7 @@ V1 establishes the initial hardware and software foundation for further developm
 
 ---
 
-## Author
+## Author Jeffin G Joseph
 
 Developed as an independent robotics engineering project, exploring embedded control systems, electromechanical integration, power electronics, and robotic manipulation.
 
