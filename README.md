@@ -1,3 +1,6 @@
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-16 at 9 57 54 AM" src="https://github.com/user-attachments/assets/94ca07d7-3185-4611-bd83-a41a83946cc9" />
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-15 at 8 16 17 PM" src="https://github.com/user-attachments/assets/c11e2241-a291-40eb-a6cc-6145fddaf7d7" />
+
 # ESP32 6 DOF-Servo Robotic Manipulator
 
 **V1 – Functional Prototype**
