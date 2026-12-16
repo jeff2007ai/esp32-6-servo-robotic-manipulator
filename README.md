@@ -1,4 +1,4 @@
-# ESP32 6-Servo Robotic Manipulator
+# ESP32 6 DOF-Servo Robotic Manipulator
 
 **V1 – Functional Prototype**
 
